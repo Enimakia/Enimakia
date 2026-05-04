@@ -13,7 +13,7 @@
 
 ## Executive Summary
 
-I am an innovative, results-driven Software Engineer bridging the gap between high-performance Artificial Intelligence models and scalable Full-Stack application architecture. With a proven track record in agile, cloud-native environments, I specialise in end-to-end model integration (OpenAI, Hugging Face), Retrieval-Augmented Generation (RAG) pipelines, and the deployment of highly available, production-ready APIs. 
+I'm a Software Engineer who bridges high-performance AI models and scalable Full-Stack application architecture. With a proven track record in agile, cloud-native environments, I specialise in end-to-end model integration (OpenAI, Hugging Face), Retrieval-Augmented Generation (RAG) pipelines, and deploying highly available, production-ready APIs. 
 
 I excel at transforming complex technical requirements into user-centric software solutions, combining deep knowledge of frameworks like Next.js and FastAPI with advanced machine learning paradigms, including Convolutional Neural Networks (MobileNetV2, EfficientNetV2).
 
